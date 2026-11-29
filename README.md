@@ -172,8 +172,8 @@ me = AviralAgarwal()
 ### 💡 Daily Inspiration
 
 <!-- DAILY-QUOTE:START -->
-> "Imagination is more important than knowledge."  
-> — **Albert Einstein**
+> "Nothing is particularly hard if you divide it into small jobs."  
+> — **Henry Ford**
 <!-- DAILY-QUOTE:END -->
 
 <br/>
