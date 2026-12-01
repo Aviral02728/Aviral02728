@@ -172,8 +172,8 @@ me = AviralAgarwal()
 ### 💡 Daily Inspiration
 
 <!-- DAILY-QUOTE:START -->
-> "Nothing is particularly hard if you divide it into small jobs."  
-> — **Henry Ford**
+> "The best way to predict the future is to invent it."  
+> — **Alan Kay**
 <!-- DAILY-QUOTE:END -->
 
 <br/>
