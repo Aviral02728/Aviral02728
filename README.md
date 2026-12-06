@@ -172,8 +172,8 @@ me = AviralAgarwal()
 ### 💡 Daily Inspiration
 
 <!-- DAILY-QUOTE:START -->
-> "An investment in knowledge pays the best interest."  
-> — **Benjamin Franklin**
+> "It’s not that I’m so smart, it’s just that I stay with problems longer."  
+> — **Albert Einstein**
 <!-- DAILY-QUOTE:END -->
 
 <br/>
