@@ -172,8 +172,8 @@ me = AviralAgarwal()
 ### 💡 Daily Inspiration
 
 <!-- DAILY-QUOTE:START -->
-> "Nothing is particularly hard if you divide it into small jobs."  
-> — **Henry Ford**
+> "It does not matter how slowly you go as long as you do not stop."  
+> — **Confucius**
 <!-- DAILY-QUOTE:END -->
 
 <br/>
